@@ -22,6 +22,7 @@ export type Database = {
           id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_name: string
@@ -48,6 +49,7 @@ export type Database = {
           name: string
           points_required: number
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -94,6 +96,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author: string
           author_id?: string | null
@@ -156,6 +159,7 @@ export type Database = {
           interaction_value: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content_id: string
           content_type: string
@@ -187,6 +191,7 @@ export type Database = {
           target_content_id: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           challenge_type: string
           created_at?: string
@@ -220,6 +225,7 @@ export type Database = {
           question_id: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           answer_text?: string | null
           answer_value: number
@@ -265,6 +271,7 @@ export type Database = {
           session_code: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -304,6 +311,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -331,6 +339,7 @@ export type Database = {
           notes: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -359,6 +368,7 @@ export type Database = {
           slug: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           content_html?: string | null
           created_at?: string | null
@@ -393,6 +403,7 @@ export type Database = {
           'Unlocking Everyday Joy: "Mindfulness for a Better You"': string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           content_html?: string | null
           created_at?: string | null
@@ -433,6 +444,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           age_group?: string | null
           created_at?: string
@@ -468,6 +480,7 @@ export type Database = {
           total_questions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           answers?: Json | null
           completed_at?: string
@@ -507,10 +520,11 @@ export type Database = {
           id: string
           is_active: boolean
           points_reward: number
-          questions: Json
+          questions: NonNullable<Json>
           time_limit_seconds: number | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           created_at?: string
@@ -519,7 +533,7 @@ export type Database = {
           id?: string
           is_active?: boolean
           points_reward?: number
-          questions: Json
+          questions: NonNullable<Json>
           time_limit_seconds?: number | null
           title: string
         }
@@ -531,7 +545,7 @@ export type Database = {
           id?: string
           is_active?: boolean
           points_reward?: number
-          questions?: Json
+          questions?: NonNullable<Json>
           time_limit_seconds?: number | null
           title?: string
         }
@@ -548,6 +562,7 @@ export type Database = {
           user_id: string
           uses: number
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -579,6 +594,7 @@ export type Database = {
           referred_id: string
           referrer_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -604,6 +620,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           badge_id: string
           earned_at?: string
@@ -633,6 +650,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           challenge_id: string
           completed_at?: string
@@ -667,6 +685,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_level?: number
@@ -702,6 +721,7 @@ export type Database = {
           learning_goals: string[] | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           created_at?: string
@@ -732,6 +752,7 @@ export type Database = {
           module_title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string
           id?: string
@@ -756,6 +777,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           granted_at?: string
           granted_by?: string | null
@@ -782,6 +804,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           created_at?: string

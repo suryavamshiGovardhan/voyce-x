@@ -1,5 +1,6 @@
 # Site audit fixes (FINAL-REPORT.md)
 - [ ] Full first-visit website audit: every declared route, visible link/button, key public journey, mobile overflow, and repair of verified defects. Signed-in journeys remain blocked until a safe test account is available; Lovable sign-in cannot mint sessions for this user-managed Supabase backend.
+- [ ] Create a one-page image of the first-time visitor journey and audit findings, clearly separated from actual visitor analytics.
 - [ ] /terms alias + signup terms link
 - [ ] Forgot password page + reset flow
 - [ ] AI4Schools: dead CTAs, fake stats/testimonials, placeholder contacts

@@ -303,7 +303,7 @@ export default function InvisibleInheritancePage() {
                   Take the Couple Test
                 </Link>
                 <Link to="/contact" className="ii-pill inline-flex items-center px-7 py-3.5 rounded-full border border-white/15 bg-white/[0.03] text-sm font-medium text-foreground hover:bg-white/[0.08] transition">
-                  Get notified
+                  Contact the team
                 </Link>
               </div>
             </div>

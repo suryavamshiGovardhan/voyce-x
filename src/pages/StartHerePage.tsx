@@ -20,7 +20,7 @@ const STEPS = [
     n: "01",
     icon: BookOpen,
     title: "Read a real story",
-    body: "A short, anonymous story from someone your age. Most people find one that sounds a little like them.",
+    body: "A short story about a familiar feeling. See if any part resonates, and leave the rest.",
     cta: "Read a story",
     to: "/stories",
   },
@@ -36,9 +36,9 @@ const STEPS = [
     n: "03",
     icon: Leaf,
     title: "Take one small next step",
-    body: "A two-minute practice you can use tonight, or a clear route to a real person if you need one.",
-    cta: "See practices",
-    to: "/tools",
+    body: "Try one short breathing pause, or find a clear route to a real person if you need one.",
+    cta: "Try the breathing pause",
+    to: "/tools#breathing-pause",
   },
 ];
 
@@ -63,7 +63,7 @@ export default function StartHerePage() {
           </StatementHeading>
           <Lede>
             VOYCE is a calm place to put a feeling into words. You don&rsquo;t have to explain your whole life, and you
-            don&rsquo;t have to sign up. Nothing is saved unless you choose to save it.
+            don&rsquo;t have to sign up. This page does not save what you write.
           </Lede>
           <ul className="mt-7 flex flex-wrap gap-2 text-sm text-foreground/75">
             {["No account", "Nothing saved", "No diagnosis", "No scores"].map((t) => (
@@ -161,8 +161,8 @@ export default function StartHerePage() {
                   </p>
                   <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                     <Button asChild className="h-11 rounded-full px-6">
-                      <Link to="/tools">
-                        Try a two-minute practice <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                      <Link to="/tools#breathing-pause">
+                        Try the breathing pause <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                       </Link>
                     </Button>
                     <Button asChild variant="outline" className="h-11 rounded-full px-6">
@@ -206,10 +206,10 @@ export default function StartHerePage() {
           </Reveal>
           <Reveal delay={80}>
             <QuietCard className="h-full">
-              <h2 className="text-lg font-medium tracking-tight">Want to keep your reflections?</h2>
+              <h2 className="text-lg font-medium tracking-tight">Want a private journal?</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Only if you want to. A free account lets you save private journal entries and see your own patterns
-                over time. You can explore everything else without one.
+                Only if you want to. An account lets you save new journal entries and see your own patterns over time.
+                The words on this page are not transferred; you can explore everything else without an account.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <Button asChild variant="outline" className="rounded-full">

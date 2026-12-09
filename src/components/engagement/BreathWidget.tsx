@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Wind } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const CYCLE_SECONDS = 8; // 4s in, 4s out
 const TOTAL_SECONDS = 60;
@@ -38,6 +39,7 @@ export default function BreathWidget() {
 
   return (
     <section
+      id="breathing-pause"
       aria-label="Sixty seconds of stillness"
       className="rounded-2xl border border-border bg-surface p-8 text-center"
     >
@@ -62,7 +64,7 @@ export default function BreathWidget() {
         </div>
       </div>
 
-      <button
+      <Button
         type="button"
         onClick={() => {
           if (running) {
@@ -72,10 +74,11 @@ export default function BreathWidget() {
             setRunning(true);
           }
         }}
-        className="mt-4 rounded-full border border-border px-6 py-2.5 text-sm font-medium transition-colors hover:border-primary/40 hover:text-primary"
+        variant="outline"
+        className="mt-4 h-11 rounded-full px-6 text-sm font-medium"
       >
         {running ? "Rest early" : done ? "Once more" : "Begin"}
-      </button>
+      </Button>
       {running && (
         <p className="mt-3 text-xs text-muted-foreground" aria-live="polite">
           {Math.max(0, Math.ceil(TOTAL_SECONDS - elapsed))} seconds remaining

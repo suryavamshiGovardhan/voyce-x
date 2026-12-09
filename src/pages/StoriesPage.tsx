@@ -85,7 +85,7 @@ function StoriesPage() {
     <>
       <SEOHead 
         title="Stories | VOYCE"
-        description="Read real, anonymous human stories about mental health, self-discovery, and quiet moments of truth. No judgement, no pressure."
+        description="Read short reflections about emotional wellbeing and quiet moments. No judgement, no pressure."
         keywords="mental health stories, anonymous stories, self-reflection, personal growth, mindfulness"
       />
       
@@ -101,7 +101,7 @@ function StoriesPage() {
                   Stories
                 </h1>
                 <p className="text-lg text-muted-foreground max-w-xl mx-auto">
-                  Real moments of quiet truth. Anonymous, grounded, human.
+                  Short reflections about everyday feelings. Notice what resonates, leave the rest.
                 </p>
               </header>
 
@@ -113,7 +113,13 @@ function StoriesPage() {
                     onClick={() => setSelectedStory(story)}
                     role="button"
                     tabIndex={0}
-                    onKeyDown={(e) => e.key === 'Enter' && setSelectedStory(story)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setSelectedStory(story);
+                      }
+                    }}
+                    className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                     aria-label={`Read story: ${story.title}`}
                   >
                     <h2 className="text-xl font-semibold text-foreground mb-3 flex items-center gap-2">
@@ -219,7 +225,8 @@ function StoriesPage() {
                   />
                   
                   <p className="text-sm text-muted-foreground mt-3">
-                    This stays on your device. If you want to save this later, you can create an account.
+                    This text is not sent or saved. It will be cleared when you leave this page; it will not be transferred
+                    into a new account.
                   </p>
                 </Card>
 
@@ -246,7 +253,7 @@ function StoriesPage() {
                 {/* Account Invite - Only here */}
                 <div className="mt-12 text-center p-6 border border-border rounded-xl">
                   <p className="text-foreground mb-4">
-                    Want to save reflections and come back later?
+                    Want to start a private journal?
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Button asChild>

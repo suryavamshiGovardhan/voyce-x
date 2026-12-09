@@ -17,9 +17,10 @@ const IS_NOT = [
 ];
 
 const HELPLINES = [
-  { name: "Tele MANAS (India, 24/7)", value: "14416 or 1-800-891-4416" },
-  { name: "KIRAN mental health helpline (India)", value: "1800-599-0019" },
-  { name: "Emergency services (India)", value: "112" },
+  { name: "Tele MANAS (India, 24/7)", value: "14416", href: "tel:14416" },
+  { name: "Tele MANAS (India, 24/7)", value: "1-800-891-4416", href: "tel:18008914416" },
+  { name: "KIRAN mental health helpline (India)", value: "1800-599-0019", href: "tel:18005990019" },
+  { name: "Emergency services (India)", value: "112", href: "tel:112" },
 ];
 
 export default function SafetyPage() {
@@ -77,12 +78,17 @@ export default function SafetyPage() {
             {HELPLINES.map((h) => (
               <li key={h.name} className="rounded-2xl border border-border p-5">
                 <p className="text-sm font-medium">{h.name}</p>
-                <p className="mt-1 text-lg font-display">{h.value}</p>
+                <a className="mt-1 inline-block min-h-11 text-lg font-display text-primary underline underline-offset-4" href={h.href}>
+                  {h.value}
+                </a>
               </li>
             ))}
           </ul>
           <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-            Outside India, contact your local emergency number or a national crisis line.
+            Outside India, contact your local emergency number. To find a country-specific crisis line, visit{" "}
+            <a href="https://findahelpline.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">
+              Find A Helpline
+            </a>.
           </p>
         </Reveal>
       </Section>

@@ -1,6 +1,7 @@
 
 import { Button } from "@/components/ui/button";
 import JapaneseIcon from "@/components/JapaneseIcon";
+import { Link } from "react-router-dom";
 
 export default function CallToActionSection() {
   return (
@@ -13,25 +14,22 @@ export default function CallToActionSection() {
         </h2>
         
         <div className="flex flex-col sm:flex-row justify-center gap-6 mb-16">
-          <Button 
-            size="lg" 
+          <Button asChild size="lg" 
             className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-12 py-4 rounded-2xl text-lg haptic-btn shadow-lg"
           >
-            Start Today
+            <Link to="/start-here">Start here — no account</Link>
           </Button>
-          <Button 
-            size="lg" 
+          <Button asChild size="lg" 
             variant="outline" 
             className="border-orange-400 text-orange-600 hover:bg-orange-50 px-12 py-4 rounded-2xl text-lg haptic-btn"
           >
-            Contact Us
+            <Link to="/contact">Contact VOYCE</Link>
           </Button>
-          <Button 
-            size="lg" 
+          <Button asChild size="lg" 
             variant="outline" 
             className="border-green-400 text-green-600 hover:bg-green-50 px-12 py-4 rounded-2xl text-lg haptic-btn"
           >
-            Join the Movement
+            <Link to="/partners">Explore partnerships</Link>
           </Button>
         </div>
         

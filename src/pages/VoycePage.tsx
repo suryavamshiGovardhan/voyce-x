@@ -121,6 +121,12 @@ export default function VoycePage() {
         description="Comprehensive guide to stress, mental health, and emotional wellbeing. Learn from ancient wisdom and modern neuroscience about managing stress, trauma, and building resilience."
         keywords="stress management, mental health education, neuroscience, trauma recovery, mindfulness, emotional wellbeing, VOYCE"
       />
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-primary focus:px-5 focus:py-2 focus:text-primary-foreground"
+      >
+        Skip to main content
+      </a>
       <div className={`min-h-screen transition-colors duration-1000 ${
         isDarkMode 
           ? 'bg-background' 
@@ -129,6 +135,7 @@ export default function VoycePage() {
         {/* Enhanced Music Player */}
         <EnhancedMusicPlayer />
 
+      <main id="main-content" tabIndex={-1}>
       {/* Hero Section */}
       <HeroSection />
 
@@ -281,6 +288,7 @@ export default function VoycePage() {
 
       {/* Call to Action */}
       <CallToActionSection />
+      </main>
 
       {/* Floating Controls */}
       <div className="fixed bottom-6 right-6 flex flex-col gap-4">

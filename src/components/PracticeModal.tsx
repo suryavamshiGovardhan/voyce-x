@@ -9,6 +9,7 @@ interface PracticeModalProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   toolTitle: string;
+  displayTitle?: string;
 }
 
 // Fallback minimal steps if a tool isn't in the data file
@@ -22,7 +23,7 @@ const fallbackSteps = [
 
 const DEFAULT_STEP_SECONDS = 90;
 
-export function PracticeModal({ open, onOpenChange, toolTitle }: PracticeModalProps) {
+export function PracticeModal({ open, onOpenChange, toolTitle, displayTitle }: PracticeModalProps) {
   const tool = useMemo(
     () => immersionToolsData.find((t) => t.title === toolTitle),
     [toolTitle]
@@ -76,7 +77,7 @@ export function PracticeModal({ open, onOpenChange, toolTitle }: PracticeModalPr
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-2xl bg-muted border-border text-foreground">
         <DialogHeader>
-          <DialogTitle className="text-2xl font-light text-foreground">{toolTitle}</DialogTitle>
+          <DialogTitle className="text-2xl font-light text-foreground">{displayTitle ?? toolTitle}</DialogTitle>
           <DialogDescription className="text-muted-foreground">
             A guided practice. Move at your own pace — the timer is a suggestion, not a rule.
           </DialogDescription>
